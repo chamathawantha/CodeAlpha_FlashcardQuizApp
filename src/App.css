@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Georgia', serif;
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.App {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.container {
+  text-align: center;
+  padding: 40px;
+  width: 100%;
+  max-width: 600px;
+}
+
+h1 {
+  color: white;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.counter {
+  color: white;
+  margin-bottom: 20px;
+  font-size: 1rem;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+  margin-bottom: 20px;
+}
+
+.question {
+  font-size: 1.4rem;
+  color: #333;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.answer {
+  font-size: 1.2rem;
+  color: #11998e;
+  margin-bottom: 20px;
+  padding: 15px;
+  background: #f0fff4;
+  border-radius: 10px;
+}
+
+.btn {
+  background: white;
+  color: #11998e;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: bold;
+  margin: 5px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  transition: transform 0.2s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.show-btn {
+  background: #11998e;
+  color: white;
+}
+
+.delete-btn {
+  background: #ff6b6b;
+  color: white;
+}
+
+.edit-btn {
+  background: #ffa500;
+  color: white;
+}
+
+.add-btn {
+  background: #764ba2;
+  color: white;
+}
+
+.cancel-btn {
+  background: #999;
+  color: white;
+}
+
+.nav-buttons {
+  margin-bottom: 15px;
+}
+
+.action-buttons {
+  margin-bottom: 20px;
+}
+
+.form-box {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+}
+
+.form-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 2px solid #11998e;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+}
